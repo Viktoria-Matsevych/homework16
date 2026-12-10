@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.14.36109.1 d17.14
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "homework16", "homework16\homework16.csproj", "{066043AA-775C-4C5B-82DD-C95EC9411ABC}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{066043AA-775C-4C5B-82DD-C95EC9411ABC}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{066043AA-775C-4C5B-82DD-C95EC9411ABC}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{066043AA-775C-4C5B-82DD-C95EC9411ABC}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{066043AA-775C-4C5B-82DD-C95EC9411ABC}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {B6EC72A4-E5DD-4F24-B40E-C86660105CD5}
+	EndGlobalSection
+EndGlobal

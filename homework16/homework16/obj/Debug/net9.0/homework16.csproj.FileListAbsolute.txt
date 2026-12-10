@@ -1,0 +1,14 @@
+C:\Users\student\Desktop\C#\homework16\homework16\homework16\bin\Debug\net9.0\homework16.exe
+C:\Users\student\Desktop\C#\homework16\homework16\homework16\bin\Debug\net9.0\homework16.deps.json
+C:\Users\student\Desktop\C#\homework16\homework16\homework16\bin\Debug\net9.0\homework16.runtimeconfig.json
+C:\Users\student\Desktop\C#\homework16\homework16\homework16\bin\Debug\net9.0\homework16.dll
+C:\Users\student\Desktop\C#\homework16\homework16\homework16\bin\Debug\net9.0\homework16.pdb
+C:\Users\student\Desktop\C#\homework16\homework16\homework16\obj\Debug\net9.0\homework16.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\student\Desktop\C#\homework16\homework16\homework16\obj\Debug\net9.0\homework16.AssemblyInfoInputs.cache
+C:\Users\student\Desktop\C#\homework16\homework16\homework16\obj\Debug\net9.0\homework16.AssemblyInfo.cs
+C:\Users\student\Desktop\C#\homework16\homework16\homework16\obj\Debug\net9.0\homework16.csproj.CoreCompileInputs.cache
+C:\Users\student\Desktop\C#\homework16\homework16\homework16\obj\Debug\net9.0\homework16.dll
+C:\Users\student\Desktop\C#\homework16\homework16\homework16\obj\Debug\net9.0\refint\homework16.dll
+C:\Users\student\Desktop\C#\homework16\homework16\homework16\obj\Debug\net9.0\homework16.pdb
+C:\Users\student\Desktop\C#\homework16\homework16\homework16\obj\Debug\net9.0\homework16.genruntimeconfig.cache
+C:\Users\student\Desktop\C#\homework16\homework16\homework16\obj\Debug\net9.0\ref\homework16.dll
